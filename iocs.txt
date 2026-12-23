@@ -1,0 +1,21 @@
+# IOCs from IR-2026-002 (Splunk BOTS v3, phishing to PowerShell Empire intrusion)
+# Values are defanged so they can't be clicked; the parser converts them back.
+
+# C2 and phishing server
+45[.]77[.]53[.]176
+
+# Empire staging URL on the C2 server
+hxxps://45[.]77[.]53[.]176/admin/get.php
+
+# Look-alike sender domain and address
+frothly[.]com
+it[@]frothly[.]com
+
+# Duplicate on purpose, to test that repeats are skipped
+45.77.53.176
+
+# Sample hash for testing hash detection (the MD5 of the BOTS v3 dataset download)
+d7ccca99a01cff070dff3c139cdc10eb
+
+
+google[.]com
